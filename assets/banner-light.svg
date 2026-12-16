@@ -1,0 +1,14 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ytallo Bruno — Software Engineer Sênior">
+  <rect width="1280" height="320" fill="#F3F0E8"/>
+  <polygon points="962,0 1280,0 1280,320 886,320" fill="#2B4BD8"/>
+
+  <text x="72" y="146" font-family="'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="92" font-weight="700" fill="#141821" letter-spacing="-2.5">Ytallo Bruno</text>
+  <text x="72" y="196" font-family="'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#141821" letter-spacing="0.2">Software Engineer Sênior</text>
+  <text x="72" y="236" font-family="'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#5A6270">Node.js, TypeScript, Java, AWS e LLMs</text>
+
+  <line x1="72" y1="262" x2="790" y2="262" stroke="#141821" stroke-opacity="0.16"/>
+  <text x="72" y="294" font-family="'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6270">Rio de Janeiro, Brasil</text>
+  <text x="790" y="294" text-anchor="end" font-family="'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6270">Em produção desde 2022</text>
+
+  <text x="1092" y="216" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif" font-size="148" font-weight="700" fill="#F3F0E8" letter-spacing="-4">YB</text>
+</svg>
