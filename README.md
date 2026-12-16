@@ -24,12 +24,12 @@ Senior software engineer with +5 years of experience building high-criticality d
 
 ## Em números
 
-|                                                               |                                                          |                                                                  |
-| :-----------------------------------------------------------: | :------------------------------------------------------: | :--------------------------------------------------------------: |
-|                            **86%**                            |                      **48% → +75%**                      |                           **~5 anos**                            |
-|    de redução no esforço manual no processo de onboarding de clientes     | de assertividade em um fluxo crítico de extração de PDFs |       construindo sistemas back-end em produção desde 2022       |
-|                           **1 dev**                           |                       **2,5 anos**                       |                              **B2**                              |
-| em liderança técnica no BTG (tarefas, code review e entregas) |         liderando projetos em grupo na graduação         | inglês intermediário-avançado, com atuação junto a times dos EUA |
+|                                                                    |                                                          |                                                                  |
+| :----------------------------------------------------------------: | :------------------------------------------------------: | :--------------------------------------------------------------: |
+|                              **86%**                               |                      **48% → +75%**                      |                           **~5 anos**                            |
+| de redução no esforço manual no processo de onboarding de clientes | de assertividade em um fluxo crítico de extração de PDFs |       construindo sistemas back-end em produção desde 2022       |
+|                             **1 dev**                              |                       **2,5 anos**                       |                              **B2**                              |
+|   em liderança técnica no BTG (tarefas, code review e entregas)    |         liderando projetos em grupo na graduação         | inglês intermediário-avançado, com atuação junto a times dos EUA |
 
 ## Experiência profissional
 
@@ -159,13 +159,14 @@ _Equipe offshore de contas dos Estados Unidos · Rio de Janeiro (remoto)_
 
 ## Projetos em destaque
 
-| Projeto                                                                                                   | Descrição                                                                                                      | Stack                                                                    |
-| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| **[Plantão Fácil](https://github.com/ytallobruno/puc-plantaofacil)**                                      | Aplicação distribuída para gestão de escalas e plantões na saúde. Destaque da turma no eixo de infraestrutura. | `.NET 8` `ASP.NET Core` `MongoDB` `JWT` `Next.js` `React Native` `xUnit` |
-| **Serviço Fácil**                                                                                         | Aplicação web para contratação de serviços domésticos, com chat em tempo real e deploy automatizado.           | `ASP.NET Core MVC` `EF Core` `MySQL` `SignalR` `Azure` `GitHub Actions`  |
-| **[Gasosa Justa](https://github.com/ytallobruno/GasosaJusta)** · [demo](https://gasosajusta.netlify.app/) | Aplicação web para dividir despesas automobilísticas entre amigos e passageiros.                               | `Next.js` `TypeScript` `Tailwind CSS` `Vitest`                           |
-| **[ResiliCucina](https://github.com/ytallobruno/ProjetoFinalModulo5)**                                    | Website de restaurante com front-end React e API Node.js.                                                      | `React` `Node.js` `JavaScript`                                           |
-| **[Fila Fácil](https://github.com/ytallobruno/puc-filafacil)**                                            | Sistema de filas para atendimento, projeto integrador da PUC Minas.                                            | `HTML` `CSS` `JavaScript` `Bootstrap`                                    |
+| Projeto                                                              | Descrição                                                                                                                                                            | Stack                                                                                       |
+| -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| **[Maia Squad](https://maiasquad.app.br)**                           | Plataforma web para consultoria de treinamento físico: gestão de alunos, prescrição de treinos, acompanhamento de evolução, check-ins e exportação de fichas em PDF. | `Next.js 16` `React 19` `TypeScript` `PostgreSQL` `Drizzle ORM` `Supabase` `Clerk` `Resend` |
+| **[Maia Squad Landing Page](https://coach.maiasquad.app.br)**        | Landing page de conversão da consultoria fitness feminina do treinador Lucas Maia, integrada comercialmente à Maia Squad.                                            | `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Framer Motion`                         |
+| **[Plantão Fácil](https://github.com/ytallobruno/puc-plantaofacil)** | Aplicação distribuída para gestão de escalas e plantões na saúde. Destaque da turma no eixo de infraestrutura.                                                       | `.NET 8` `ASP.NET Core` `MongoDB` `JWT` `Next.js` `React Native` `xUnit`                    |
+| **Serviço Fácil**                                                    | Aplicação web para contratação de serviços domésticos, com chat em tempo real e deploy automatizado.                                                                 | `ASP.NET Core MVC` `EF Core` `MySQL` `SignalR` `Azure` `GitHub Actions`                     |
+| **[Gasosa Justa](https://gasosajusta.netlify.app/)**                 | Aplicação web para dividir despesas automobilísticas entre amigos e passageiros.                                                                                     | `Next.js` `TypeScript` `Tailwind CSS` `Vitest`                                              |
+| **[Fila Fácil](https://github.com/ytallobruno/puc-filafacil)**       | Sistema de filas para atendimento, projeto integrador da PUC Minas.                                                                                                  | `HTML` `CSS` `JavaScript` `Bootstrap`                                                       |
 
 **Outros projetos:** [Contador Regressivo](https://github.com/ytallobruno/contadorRegressivo) · [BattleFRONT](https://github.com/ytallobruno/ProjetoFinalModulo2) · [APOD](https://github.com/ytallobruno/projetoAPOD) · [Mensagens Escondidas](https://github.com/ytallobruno/ProjetoMensagemEscondida)
 
